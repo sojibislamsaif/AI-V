@@ -1,0 +1,50 @@
+/* ================================= Tab Css Start =========================== */
+.custom--tab {
+    justify-content: center;
+    margin-bottom: 32px;
+    gap: 10px;
+
+    .nav-item {
+        border-bottom: 0;
+        padding: 0px;
+
+        .nav-link {
+            color: hsl(var(--white));
+            padding: 10px 16px;
+            background-color: hsl(var(--section-bg)) !important;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: .4s;
+            border: 1px solid hsl(var(--white) / 0.08) !important;
+
+            @include lg-screen {
+                padding: 10px !important;
+                font-size: 16px;
+            }
+
+            @include msm-screen {
+                padding: 8px 10px !important;
+                font-size: 15px;
+            }
+
+            &.active {
+                color: hsl(var(--white));
+                background-color: hsl(var(--base-d-200)) !important;
+                border: 1px solid transparent !important;
+
+                &:hover {
+                    color: hsl(var(--white));
+                    background-color: hsl(var(--base-d-200)) !important;
+                }
+            }
+
+            &:hover {
+                color: hsl(var(--white));
+                background-color: hsl(var(--base-d-200)) !important;
+            }
+        }
+    }
+}
+
+/* ================================= Tab Css End =========================== */

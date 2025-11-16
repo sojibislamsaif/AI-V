@@ -1,0 +1,54 @@
+/* ======================  Brand Section Start  ======================*/
+.brand__area {
+    position: relative;
+    z-index: 1;
+    padding: 30px 0;
+    background-color: hsl(var(--section-bg));
+    .brand__slider {
+        position: relative;
+        z-index: 1;
+
+        &::after,
+        &::before {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: rem(200px);
+            height: 100%;
+            z-index: 2;
+            content: "";
+            background-image: linear-gradient(to right, hsl(var(--section-bg)), transparent);
+
+            @include msm-screen {
+                width: rem(120px);
+            }
+        }
+
+        &::before {
+            left: auto;
+            right: 0;
+            transform: rotate(180deg);
+        }
+
+
+        .slide-transition {
+            transition-timing-function: linear;
+        }
+
+        .inner-slide-element {
+            width: auto;
+            display: inline-block;
+            padding: rem(0) rem(40px);
+
+            @include md-screen {
+                padding: rem(0px) rem(30px);
+            }
+
+            @include sm-screen {
+                padding: rem(0px) rem(20px);
+            }
+        }
+    }
+}
+
+/* ======================  Brand Section End  ======================*/

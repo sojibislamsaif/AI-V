@@ -1,0 +1,88 @@
+/* ======================  Benefits Section Start  ======================*/
+.choose-us-section {
+    position: relative;
+    z-index: 1;
+
+    .choose-item {
+        padding: rem(55px) rem(32px);
+        border-radius: rem(24px);
+        text-align: center;
+        background-color: hsl(var(--white) / 0.02);
+        background-image: linear-gradient(to bottom, hsl(var(--base) / 0.1), hsl(var(--base) / 0.02), hsl(var(--base) / 0.1));
+        position: relative;
+        z-index: 1;
+        height: 100%;
+
+        @include xl-screen {
+            padding: rem(40px) rem(24px);
+        }
+
+        &:hover {
+            &::before {
+                opacity: 1;
+            }
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            padding: rem(1px);
+            background: linear-gradient(160deg, hsl(var(--base)) 0%, transparent 55%, hsl(var(--base)) 100%);
+            border-radius: inherit;
+            --m: conic-gradient(#000 0 0);
+            mask: var(--m) content-box exclude, var(--m);
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+
+        &__icon {
+            width: rem(70px);
+            height: rem(70px);
+            background-color: hsl(var(--base));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: rem(24px);
+            color: hsl(var(--white));
+            font-size: rem(24px);
+            background-image: url(../images/line-sp.png);
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+        }
+
+        &__title {
+            margin-bottom: rem(12px);
+        }
+    }
+
+
+    .gear__sp {
+        top: 0;
+
+        @include msm-screen {
+            display: none;
+        }
+    }
+
+    .gear__right {
+        top: unset;
+        bottom: -140px;
+
+        @include msm-screen {
+            display: none;
+        }
+    }
+}
+
+
+main:has(.body-bg) .choose-us-section::after {
+    display: none;
+}
+
+/* ======================  Benefits Section End  ======================*/

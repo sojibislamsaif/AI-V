@@ -1,0 +1,76 @@
+/* ================================= Badge Css Start =========================== */
+.badge {
+  font-size: rem(12px);
+  border-radius: 30px;
+  padding: 6px 10px;
+  font-weight: 500;
+  position: relative;
+  text-align: center;
+  padding-left: 20px;
+  border: 1px solid transparent;
+  line-height: 1;
+
+  &::before {
+    position: absolute;
+    content: "";
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background: hsl(var(--white));
+    border-radius: 50%;
+  }
+}
+
+.badge {
+  &--base {
+    background-color: hsl(var(--base)) !important;
+    color: hsl(var(--btn-color)) !important;
+    border-color: hsl(var(--base));
+
+    &::before {
+      background: hsl(var(--btn-color));
+    }
+  }
+
+  &--primary {
+    background-color: hsl(var(--primary)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--primary));
+  }
+
+  &--secondary {
+    background-color: hsl(var(--secondary)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--secondary));
+
+  }
+
+  &--success {
+    background-color: hsl(var(--success)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--success));
+  }
+
+  &--danger {
+    background-color: hsl(var(--danger)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--danger));
+  }
+
+  &--warning {
+    background-color: hsl(var(--warning)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--warning));
+  }
+
+  &--info {
+    background-color: hsl(var(--info)) !important;
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--info));
+
+  }
+}
+
+/* ================================= Badge Css End =========================== */

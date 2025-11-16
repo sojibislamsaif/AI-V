@@ -1,0 +1,70 @@
+/*=====================counter section css start her===================== */
+
+.counterup-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    @include sm-screen {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    &__content {
+        text-align: center;
+        background-color: hsl(var(--section-bg));
+        padding: 32px;
+        border-radius: 8px;
+        width: 100%;
+    }
+
+    &__title {
+        color: hsl(var(--white));
+        @include xsm-screen {
+            font-size: rem(20px);
+        }
+    }
+    &__number {
+        margin-bottom: 15px;
+        @include xl-screen {
+            margin-bottom: 5px;
+        }
+    }
+    &__text {
+        font-weight: 600;
+        font-family: var(--heading-font);
+        font-size: 18px;
+        color: hsl(var(--white));
+        @include lg-screen {
+            font-size: 16px;
+        }
+        @include xsm-screen {
+            font-size: 12px;
+        }
+    }
+
+    .counterup-wrapper {
+        @include sm-screen {
+            flex-direction: column;
+        }
+    }
+}
+
+.odometer {
+    font-size: rem(72px);
+    line-height: 1;
+    color: hsl(var(--white));
+    @include lg-screen {
+        font-size: 64px;
+    }
+    @include md-screen {
+        font-size: 48px;
+    }
+    @include msm-screen {
+        font-size: 40px;
+    }
+}
+.odometer-digit:last-child {
+    padding-right: 6px;
+}
+/*=====================counter section css end her===================== */

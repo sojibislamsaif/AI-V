@@ -1,0 +1,77 @@
+// /* Font Family*/
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Outfit:wght@100..900&display=swap');
+
+/* ========================= Css Variables Start ======================== */
+:root {
+  /* Font Family */
+  --heading-font: "Outfit", sans-serif;
+  --body-font: "Lexend", sans-serif;
+  --newsletter-h: 0;
+
+  /* ========================= Theme Color Start ============================= */
+
+  // /* Base Color */
+  // @include colorVariable(--base, #c30747, 10);
+  @include colorVariable(--base, #386eec, 10);
+
+  /* Base Two Color */
+  // @include colorVariable(--base, #ff4f01, 10);
+
+  /* ========================= Theme Color End ============================= */
+
+  /* ========================= Color Variables Start =========================== */
+  // White Color
+  @include colorVariable(--white, #ffffff);
+
+  // Body Color
+  @include colorVariable(--body-color, #ffffff);
+  // Body bg
+  @include colorVariable(--body-bg, #080030);
+  // heading-color
+  @include colorVariable(--heading-color, #ffffff);
+
+  // Black Color
+  @include colorVariable(--black, #000000);
+
+  //Border Color
+  @include colorVariable(--border-color, #ffffff);
+
+  // Section Background
+  @include colorVariable(--section-bg, #140d3a);
+  // btn-color
+  @include colorVariable(--btn-color, #071302);
+  /* ================================ Box Shadow Start =============================== */
+  // Header Box shadow
+  --header-box-shadow: 0px -1px 15px 3px hsl(var(--black) / 0.3);
+  // Mobile bottom fix menu box shadow
+  --mobile-box-shadow: 0px -1px 5px 0px hsl(var(--black) / 0.92);
+  // Card box shadow
+  --box-shadow: 0px 2px 15px hsl(var(--black) / 0.05);
+  --base-gradient: linear-gradient(90deg, hsl(var(--base)) 0%, hsl(var(--base-two)) 100%);
+
+  /* ================================ Box Shadow End =============================== */
+
+  /* ============================== Bootstrap Modifier Start ============================== */
+  /* Primary Color */
+  @include colorVariable(--primary, #0007cc, 5);
+
+  /* Secondary Color */
+  @include colorVariable(--secondary, #6d767e, 5);
+
+  /* Success Color */
+  @include colorVariable(--success, #1bcc00, 5);
+
+  /* Danger Color */
+  @include colorVariable(--danger, #fb4646, 5);
+
+  /* Warning Color */
+  @include colorVariable(--warning, #eb9c00, 5);
+
+  /* Info Color */
+  @include colorVariable(--info, #00bbff, 5);
+
+  /* ============================== Bootstrap Modifier End ============================== */
+}
+
+/* ========================= Css Variables End =========================== */

@@ -1,0 +1,133 @@
+/* ======================  Hero Section Start  ======================*/
+.hero__area {
+    padding-top: rem(240px);
+    padding-bottom: 32px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+
+    @include md-screen {
+        padding-top: rem(80px);
+    }
+
+    @include msm-screen {
+        padding: rem(60px) 0;
+    }
+}
+
+
+
+.hero__sp {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: -3;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    pointer-events: none;
+    -webkit-mask-image: url(../images/hero/bg-sp.png);
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    height: 100%;
+    background: linear-gradient(135deg, hsl(var(--base)/.6) 0%, hsl(var(--black)) 100%);
+
+    img {
+        width: 100%;
+    }
+}
+
+.hero__title {
+
+    h1 {
+        font-size: 90px;
+        text-transform: capitalize;
+        margin-bottom: rem(32px);
+
+        @include xxl-screen {
+            font-size: 80px;
+        }
+
+        @include xl-screen {
+            font-size: 72px;
+        }
+
+        @include lg-screen {
+            font-size: 64px;
+        }
+
+        @include sm-screen {
+            font-size: 56px;
+        }
+
+        @include msm-screen {
+            font-size: 48px;
+        }
+
+        @include xsm-screen {
+            font-size: 40px;
+        }
+    }
+}
+
+.video-wrapper {
+    display: flex;
+    width: 250px;
+    height: 430px;
+    position: relative;
+    margin: 0 auto;
+    z-index: 1;
+}
+
+.single-video {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    border-radius: 10px;
+    transition: .2s linear;
+
+    &:hover {
+        z-index: 5 !important;
+        position: absolute;
+        max-height: 100% !important;
+        bottom: 0 !important;
+        video {
+            transform: scale(1.1);
+        }
+    }
+
+    video {
+        width: 250px;
+        border-radius: 10px;
+        object-fit: cover;
+        border: 1px dashed hsl(var(--white)/.1);
+        transition: .2s linear;
+    }
+
+    &:last-child {
+        left: 45%;
+        transform: rotate(24deg);
+        z-index: -1;
+        max-height: 90%;
+        bottom: 5%;
+    }
+
+    &:first-child {
+        left: -45%;
+        transform: rotate(-24deg);
+        z-index: -1;
+        max-height: 90%;
+        bottom: 5%;
+    }
+
+}
+
+/* ======================  Hero Section End  ======================*/

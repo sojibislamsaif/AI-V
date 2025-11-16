@@ -1,0 +1,417 @@
+/* ======================  Tutorials Section Start  ======================*/
+.tutorials__area {
+    position: relative;
+    z-index: 1;
+
+    .tutorials__sp {
+        position: absolute;
+        left: 0;
+        bottom: -24%;
+        width: 100%;
+        z-index: -3;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        pointer-events: none;
+        -webkit-mask-image: url(../images/hero/bg-sp.png);
+        -webkit-mask-size: 100% 100%;
+        mask-size: 100% 100%;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        background: hsl(var(--base)/.3);
+        height: 100%;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .tutorials__star {
+        position: absolute;
+        left: 7%;
+        top: 30%;
+        z-index: -1;
+        user-select: none;
+        pointer-events: none;
+        max-width: rem(30px);
+        animation: zoomStar 1.2s linear 0s infinite alternate none;
+        color: hsl(var(--base));
+        width: 40px;
+
+        img {
+            width: 100%;
+        }
+
+        &.tutorials__star__two {
+            left: auto;
+            right: 10%;
+            top: 2%;
+            color: hsl(var(--base));
+            width: 40px;
+        }
+    }
+
+    .gx-5 {
+        --bs-gutter-x: 60px;
+    }
+
+    .tutorials__main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+        gap: rem(80px);
+
+        @include md-screen {
+            gap: rem(40px);
+        }
+
+        &__single {
+            padding: rem(60px) rem(32px);
+            padding-bottom: 0 !important;
+            border-radius: rem(24px);
+            background-color: hsl(var(--body-bg));
+            background-image: linear-gradient(to bottom, hsl(var(--base) / 0.3), transparent);
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+
+            @include xl-screen {
+                padding: rem(48px) rem(24px);
+            }
+
+            @include msm-screen {
+                padding: rem(32px) rem(20px);
+            }
+
+            &::after {
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                height: 40%;
+                background-image: linear-gradient(to top, hsl(var(--body-bg)), transparent);
+                content: "";
+                z-index: -1;
+            }
+
+            .icon {
+                width: rem(90px);
+                height: rem(90px);
+                background-color: hsl(var(--black) / 0.2);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: rem(32px);
+                margin-left: auto;
+                margin-right: auto;
+                font-size: rem(32px);
+                background-image: url(../images/line-sp-white.png);
+                background-size: cover;
+                background-position: center center;
+                background-repeat: no-repeat;
+            }
+
+            .title {
+                margin-bottom: rem(12px);
+            }
+
+            .text {
+                margin-bottom: rem(10px);
+            }
+
+            .number {
+                font-size: rem(140px);
+                margin-bottom: 0;
+                color: hsl(var(--white) / 0.1);
+                -webkit-text-fill-color: transparent;
+                -webkit-text-stroke-width: rem(1px);
+                -webkit-text-stroke-color: hsl(var(--base));
+                position: relative;
+                z-index: -2;
+                bottom: rem(-35px);
+                user-select: none;
+            }
+        }
+    }
+}
+
+.tutorial-item-wrapper {
+    position: relative;
+
+}
+
+.tutorial-item-wrapper div[class*='col-'] {
+
+    &:nth-child(1) {
+        .tutorials__shape {
+            position: absolute;
+            left: 120px;
+            top: 40px;
+            width: 280px;
+            z-index: 6;
+            -webkit-user-select: none;
+            user-select: none;
+            pointer-events: none;
+            -webkit-mask-image: url(../images/shapes/hs-1.png);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            height: 250px;
+            background: linear-gradient(220deg, hsl(var(--base)) 31.24%, #081403 58.93%);
+
+            @include xl-screen {
+                display: none;
+            }
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    &:nth-child(2) {
+        .tutorials__shape {
+            position: absolute;
+            right: 217px;
+            top: -23px;
+            width: 269px;
+            z-index: 6;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            pointer-events: none;
+            -webkit-mask-image: url(../images/shapes/hs-2.png);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            height: 220px;
+            background: linear-gradient(315deg, hsl(var(--base)) 39.88%, #081403 59.27%);
+
+            @include xl-screen {
+                display: none;
+            }
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .shape-two {
+            position: absolute;
+            left: 140px;
+            bottom: 0px;
+            width: 269px;
+            z-index: 6;
+            -webkit-user-select: none;
+            user-select: none;
+            pointer-events: none;
+            -webkit-mask-image: url(../images/shapes/hs-4.png);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            height: 220px;
+            background: linear-gradient(54deg, hsl(var(--base)) 39%, #081403 59.13%);
+
+            @include xl-screen {
+                display: none;
+            }
+        }
+    }
+
+    &:nth-child(3) {
+        .tutorials__shape {
+            position: absolute;
+            right: 140px;
+            bottom: 0px;
+            width: 280px;
+            z-index: 6;
+            -webkit-user-select: none;
+            user-select: none;
+            pointer-events: none;
+            -webkit-mask-image: url(../images/shapes/hs-3.png);
+            -webkit-mask-size: 100% 100%;
+            mask-size: 100% 100%;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            height: 250px;
+            background: linear-gradient(54deg, hsl(var(--base)) 39%, #081403 59.13%);
+
+            @include xl-screen {
+                display: none;
+            }
+
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* ======================  Tutorials Section End  ======================*/
+
+
+
+.how-work-wrapper {
+    position: relative;
+    z-index: 1;
+    padding: 100px 60px;
+    border-radius: 30px;
+    background: hsl(var(--section-bg));
+    overflow: hidden;
+
+    @include xl-screen {
+        padding: 80px 30px;
+    }
+
+    @include sm-screen {
+        -webkit-mask-image: none;
+        overflow: hidden;
+    }
+
+    &::after {
+        position: absolute;
+        bottom: -150px;
+        left: -150px;
+        content: '';
+        width: 300px;
+        height: 300px;
+        background: hsl(var(--base));
+        filter: blur(100px);
+        transform: scale(1);
+        animation: pulse 6s ease-in-out infinite;
+    }
+
+    &::before {
+        right: -150px;
+        top: -150px;
+        position: absolute;
+        content: '';
+        background-color: #651DFF80;
+        width: 300px;
+        height: 300px;
+        filter: blur(100px);
+        transform: scale(1);
+        animation: pulse 8s ease-in-out infinite;
+    }
+}
+
+.how-work-item {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+
+    &__icon {
+        font-size: 40px;
+        color: hsl(var(--white));
+        width: 120px;
+        height: 120px;
+        position: relative;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: hsl(var(--base));
+        margin: 0 auto;
+        border: 6px solid hsl(var(--base-d-200));
+
+        @include sm-screen {
+            width: 80px;
+            height: 80px;
+            border-width: 3px;
+            font-size: 24px;
+        }
+
+        &:has(.la-paper-plane) i {
+            transform: rotate(330deg);
+        }
+    }
+
+    &__number {
+        position: absolute;
+        top: -2px;
+        left: -10px;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 5px solid hsl(var(--white)/.3);
+        color: hsl(var(--white));
+        font-weight: 700;
+        display: flex;
+        font-size: 16px;
+        justify-content: center;
+        align-items: center;
+        background-color: hsl(var(--base));
+
+        @include sm-screen {
+            width: 30px;
+            height: 30px;
+            border: 3px solid hsl(var(--black));
+        }
+    }
+
+    &__content {
+        margin-top: 30px;
+
+        @include sm-screen {
+            margin-top: 15px;
+        }
+    }
+
+    &__title {
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: hsl(var(--white));
+    }
+
+    &__desc {
+        max-width: 250px;
+        margin: 0 auto;
+        font-weight: 500;
+    }
+
+    &__shape {
+        position: absolute;
+        top: 40px;
+        right: -151px;
+        z-index: 1;
+
+        @include xl-screen {
+            width: 70%;
+            right: -140px;
+        }
+
+        @include lg-screen {
+            width: 60%;
+            right: -107px;
+        }
+
+        @include sm-screen {
+            width: 60%;
+            right: -80px;
+            top: 30px;
+        }
+
+        @include msm-screen {
+            display: none;
+        }
+    }
+}
+
+div [class*=col]:last-child .how-work-item__shape {
+    display: none;
+}
+
+div [class*=col]:nth-of-type(3n + 2) .how-work-item__shape {
+    @include md-screen {
+        display: none;
+    }
+}

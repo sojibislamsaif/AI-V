@@ -1,0 +1,58 @@
+/* ======================  Faq Section Start  ======================*/
+.faq__area {
+    position: relative;
+    z-index: 1;
+
+    .faq__star {
+        position: absolute;
+        left: 10%;
+        bottom: 28%;
+        z-index: -1;
+        user-select: none;
+        pointer-events: none;
+        max-width: rem(30px);
+        animation: zoomStar 1.2s linear 0s infinite alternate none;
+        color: hsl(var(--base));
+        width: 40px;
+
+        img {
+            width: 100%;
+        }
+
+        &.faq__star__two {
+            left: auto;
+            right: 10%;
+            top: 0;
+            bottom: auto;
+            color: hsl(var(--base));
+            width: 40px;
+        }
+    }
+
+    .faq__sp {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        z-index: -3;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        pointer-events: none;
+        -webkit-mask-image: url(../images/faq-sp.png);
+        -webkit-mask-size: 100% 100%;
+        mask-size: 100% 100%;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        background: hsl(var(--base)/.3);
+        height: 100%;
+
+        img {
+            width: 100%;
+        }
+    }
+
+}
+
+/* ======================  Faq Section End  ======================*/

@@ -1,0 +1,348 @@
+/* ================================= Dashboard Css Start =========================== */
+.dashboard {
+  position: relative;
+
+  &__right {
+    width: 100%;
+    margin-left: 300px;
+    background-color: hsl(var(--body-bg));
+
+    @include md-screen {
+      width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  // ======================= Dashboard Header Start======================= 
+  .dropdown {
+    display: inline-block !important;
+
+    @include sm-screen {}
+  }
+
+  .dashboard-header {
+    padding: 16px 32px;
+    gap: 10px;
+    background: hsl(var(--section-bg));
+
+    &__left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    &__right {
+      gap: 15px;
+    }
+  }
+
+  /* User Info Css Start */
+  .user-info {
+    position: relative;
+
+    &__button {
+      position: relative;
+      padding-right: 30px;
+      cursor: pointer;
+
+      &::before {
+        position: absolute;
+        content: "\f107";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        color: hsl(var(--white));
+        @extend .fs-16;
+        pointer-events: none;
+      }
+    }
+
+    .user-info-dropdown {
+      border-radius: 5px;
+      overflow: hidden;
+      transition: 0.25s linear;
+      background-color: hsl(var(--section-bg));
+      box-shadow: 0px 5px 25px rgb(0 0 0 / 10%);
+      width: 200px;
+      position: absolute;
+      right: 0;
+      z-index: 9;
+      top: 100%;
+      margin-top: 15px;
+      transform: scale(.95);
+      visibility: hidden;
+      opacity: 0;
+      border: 1px solid hsl(var(--white)/0.08);
+
+      &.show {
+        visibility: visible;
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      @include md-screen {
+        transform: unset !important;
+        top: 43px !important;
+      }
+
+      &__item {
+        &:last-child {
+          .user-info-dropdown__link {
+            border-bottom: 0 !important;
+          }
+        }
+      }
+
+      &__link {
+        padding: 8px 16px !important;
+        color: hsl(var(--white)) !important;
+        margin-left: 0 !important;
+        width: 100%;
+        font-weight: 600;
+        text-align: left;
+        @extend .fs-15;
+
+        &.active {
+          background-color: hsl(var(--base));
+        }
+
+        &:hover {
+          background-color: hsl(var(--base)/.8);
+          color: hsl(var(--white)) !important;
+        }
+
+        .icon {
+          margin-right: 8px;
+        }
+      }
+    }
+
+    &__thumb {
+      width: 40px;
+      height: 40px;
+      overflow: hidden;
+      border-radius: 5px;
+    }
+
+    &__name {
+      color: hsl(var(--white));
+      @extend .fs-15;
+    }
+  }
+
+  /* User Info Css End */
+
+  // ======================= Dashboard Header End ======================= 
+
+  // ========== Dashboard Body Start ===============
+  .dashboard-body {
+    position: relative;
+    padding: 56px;
+    min-height: 100vh;
+    overflow: hidden;
+
+    @include xxl-screen {
+      padding: 56px 40px;
+    }
+
+    @include xl-screen {
+      padding: 56px 32px;
+    }
+
+    @include lg-screen {
+      padding: 40px 24px;
+    }
+
+    @include sm-screen {
+      padding: 32px 16px;
+    }
+
+    &.dashboard-item-plan {
+      padding: 40px 50px;
+
+      @include xsm-screen {
+        padding: 32px 30px;
+      }
+    }
+
+    &__top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 70px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+
+      @include msm-screen {
+        margin-bottom: 40px;
+      }
+
+      .input-group {
+        .btn {
+          background: var(--base-gradient);
+
+          .btn-icon {
+            font-size: 20px;
+          }
+        }
+      }
+    }
+
+    &__title {
+      font-weight: 400;
+      margin-bottom: 0;
+      font-family: var(--body-font);
+    }
+
+    &__bar {
+      &-icon {
+        color: hsl(var(--white));
+        font-size: 1.5625rem; //25px
+        cursor: pointer;
+      }
+    }
+  }
+
+  // Dashboard Card
+  .widget-card {
+    padding: 30px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    background-color: hsl(var(--section-bg));
+    transition: .25s ease-in-out;
+    display: flex;
+    gap: 15px;
+    height: 100%;
+
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: -65px;
+      right: -65px;
+      width: 115px;
+      height: 115px;
+      background-color: hsl(var(--base));
+      filter: blur(100px);
+      z-index: -1;
+      transition: 0.2s linear;
+    }
+
+    &:hover {
+      transform: translateY(-4px);
+
+      &::after {
+        transform: scale(1.6);
+      }
+    }
+
+    @include xl-screen {
+      padding: 16px;
+    }
+
+    @include sm-screen {
+      padding: 16px;
+    }
+
+    &__icon {
+      background: hsl(var(--base)/.1);
+      font-size: 1.5rem;
+      width: 60px;
+      color: hsl(var(--base));
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 6px;
+
+      img {
+        width: 32px;
+      }
+
+      @include msm-screen {
+        width: 40px;
+        height: 40px;
+        @include fs-16;
+      }
+    }
+
+    &__content {
+      width: calc(100% - 60px);
+    }
+
+    &__value {
+      margin-bottom: 0px;
+
+      @include msm-screen {
+        @include fs-13;
+      }
+    }
+
+    &__title {
+      color: hsl(var(--white)/0.9);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+  }
+
+  /*====== dashboard table css start here ======*/
+  .dashboard-table {
+    margin-top: 32px;
+
+    &__title {
+      font-family: var(--body-font);
+      font-weight: 500;
+    }
+  }
+
+  /*====== dashboard table css start here ======*/
+
+  // ========== Dashboard Body End ==============
+}
+
+.contact-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  @include msm-screen {
+    display: none;
+  }
+  &__item {
+    margin-right: 30px;
+    position: relative;
+
+    @include sm-screen {
+      margin-right: 10px;
+    }
+
+    &:last-child {
+      padding-right: 0;
+      margin-right: 0;
+    }
+
+    &-icon {
+      @extend .fs-16;
+      color: hsl(var(--white));
+      border-radius: 50%;
+      margin-right: 10px;
+      display: inline-block;
+    }
+  }
+
+  &__link {
+    color: hsl(var(--white));
+    font-weight: 400;
+    font-family: var(--body-font);
+
+    &:hover &-icon {
+      color: hsl(var(--white));
+    }
+  }
+}
+
+/* ================================= Dashboard Css End =========================== */

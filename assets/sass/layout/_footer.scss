@@ -1,0 +1,221 @@
+/* ======================  Footer Section Start  ======================*/
+.footer__area {
+  padding-bottom: rem(40px);
+  margin-top: auto;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  background-color: hsl(var(--btn-color));
+  .footer__gear {
+    position: absolute;
+    right: rem(-80px);
+    bottom: rem(-80px);
+    z-index: -3;
+    user-select: none;
+    pointer-events: none;
+    max-width: rem(380px);
+    padding: rem(20px);
+
+    @include msm-screen {
+      display: none;
+    }
+
+    &__two {
+      right: auto;
+      left: rem(-80px);
+
+      img {
+        animation: gearAnimation 20s linear 0s infinite normal none !important;
+      }
+    }
+
+    img {
+      width: 100%;
+      animation: gearAnimationReverse 20s linear 0s infinite normal none;
+    }
+
+    &::after {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      z-index: 1;
+      background-image: linear-gradient(to right top, hsl(var(--body-bg)) 10%, transparent);
+    }
+  }
+
+  .footer__about {
+    a {
+      margin-bottom: rem(20px);
+
+      img {
+        max-width: rem(180px);
+        width: 100%;
+      }
+    }
+
+    p {
+      color: hsl(var(--white));
+      margin-bottom: rem(28px);
+      max-width: rem(300px);
+    }
+  }
+
+  .footer__single {
+    h4 {
+      font-size: rem(20px);
+      font-weight: 500;
+      text-transform: capitalize;
+      margin-bottom: rem(32px);
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: rem(20px);
+
+      li {
+        a {
+          font-size: rem(16px);
+          font-weight: 400;
+          color: hsl(var(--white));
+          text-transform: capitalize;
+          transition: .3s;
+
+          &:hover {
+            color: hsl(var(--base));
+          }
+        }
+      }
+    }
+
+    &__form {
+      position: relative;
+      z-index: 1;
+
+      input {
+        padding-right: rem(42px);
+        background-color: hsl(var(--white) / 0.01);
+        border-color: hsl(var(--white) / 0.06);
+
+        &:focus~button {
+          i {
+            color: hsl(var(--base));
+            transform: rotate(45deg);
+          }
+        }
+      }
+
+      button {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 2;
+        width: rem(40px);
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+        font-size: rem(24px);
+        border: none;
+        outline: none;
+        transition: .3s;
+
+        i {
+          margin-top: rem(-4px);
+          transition: .3s;
+        }
+
+        &:hover {
+          i {
+            color: hsl(var(--base));
+            transform: rotate(45deg);
+          }
+        }
+      }
+    }
+  }
+
+  .footer__copyright {
+    padding-top: 32px;
+    text-align: center;
+    border-top: 1px solid hsl(var(--white) / .1);
+    margin-top: 60px;
+
+    span {
+      color: hsl(var(--white));
+      font-size: rem(18px);
+      font-weight: 400;
+
+      a {
+        color: hsl(var(--base));
+        transition: .3s;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  /* Footer Contact */
+  .footer-contact-menu {
+    &__item {
+      display: flex;
+      padding-bottom: 16px;
+
+      &:last-child {
+        padding-bottom: 0;
+      }
+
+      &-icon {
+        width: 15px;
+        color: hsl(var(--base));
+        font-size: 1.25rem; // 20px
+      }
+
+      &-content {
+        width: calc(100% - 15px);
+        padding-left: 15px;
+
+        p {
+          font-weight: 500;
+        }
+
+        .link {
+          color: hsl(var(--white)/.7);
+
+          &:hover {
+            color: hsl(var(--base));
+          }
+        }
+      }
+    }
+  }
+}
+
+.body-bg {
+  bottom: -1.875rem;
+  z-index: -3;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  pointer-events: none;
+  -webkit-mask-image: url(../images/blog/blog-sp.png);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  background: hsl(var(--base)/.3);
+  height: 300px;
+}
+
+/* ======================  Footer Section End  ======================*/

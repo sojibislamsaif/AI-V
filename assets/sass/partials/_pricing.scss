@@ -1,0 +1,152 @@
+/* ======================  Pricing Section Start  ======================*/
+.pricing__area {
+    position: relative;
+    z-index: 1;
+
+    .pricing__star {
+        position: absolute;
+        left: 8%;
+        bottom: 28%;
+        z-index: -1;
+        user-select: none;
+        pointer-events: none;
+        max-width: rem(30px);
+        animation: zoomStar 1.2s linear 0s infinite alternate none;
+        color: hsl(var(--base));
+        width: 40px;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .gear__sp {
+        top: 0;
+
+        @include msm-screen {
+            display: none;
+        }
+    }
+
+    .gear__sp__two {
+        bottom: 5%;
+        top: unset;
+
+        @include msm-screen {
+            display: none;
+        }
+    }
+}
+
+.pricing-item {
+    padding: rem(32px);
+    border-radius: rem(24px);
+    border: rem(1px) solid hsl(var(--white) / 0.04);
+    height: 100%;
+    background-image: linear-gradient(to bottom, hsl(var(--base) / 0.04), hsl(var(--base) / 0.3), hsl(var(--base) / 0.04));
+    flex-direction: column;
+    display: flex;
+
+    @include xl-screen {
+        padding: rem(32px) rem(24px);
+    }
+
+
+    &__topbar {
+        margin-bottom: rem(24px);
+
+        @include msm-screen {
+            margin-bottom: rem(20px);
+            padding-bottom: rem(20px);
+        }
+    }
+
+
+    &__title {
+        margin-bottom: rem(12px);
+    }
+
+    &__desc {
+        font-size: rem(14px);
+        margin-bottom: rem(24px);
+        color: hsl(var(--white));
+    }
+
+    &__amount {
+        font-size: rem(40px);
+        margin-bottom: 0;
+
+        @include xl-screen {
+            font-size: rem(32px);
+        }
+
+        @include msm-screen {
+            font-size: rem(24px);
+        }
+
+        span {
+            font-size: rem(20px);
+
+            @include msm-screen {
+                font-size: rem(16px);
+            }
+        }
+    }
+
+}
+
+.pricing-list {
+    display: flex;
+    flex-direction: column;
+    gap: rem(16px);
+    margin-top: 24px;
+    position: relative;
+    -webkit-box-flex: 1;
+    flex: 1;
+    padding: 20px 16px;
+    border-radius: 12px;
+    background: linear-gradient(266deg, hsl(var(--base) / 0.05) -11.87%, hsl(var(--base) / 0.05) 114.26%);
+    border: 1px solid hsl(var(--white) / 0.05);
+
+    @include xl-screen {
+        gap: rem(20px);
+        margin-bottom: rem(32px);
+    }
+
+    @include sm-screen {
+        gap: rem(12px);
+        margin-bottom: rem(24px);
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        color: hsl(var(--white) / 0.8);
+        gap: rem(14px);
+        font-size: rem(16px);
+        font-weight: 400;
+
+        @include sm-screen {
+            font-size: rem(18px);
+        }
+
+        @include xsm-screen {
+            font-size: rem(16px);
+            gap: rem(10px);
+        }
+
+        i {
+            font-size: 18px;
+            flex-shrink: 0;
+            display: flex;
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            color: hsl(var(--base));
+        }
+    }
+}
+
+
+/* ======================  Pricing Section End  ======================*/

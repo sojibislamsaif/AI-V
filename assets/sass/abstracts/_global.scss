@@ -1,0 +1,186 @@
+/* ======================  Section Heading Start  ======================*/
+.section-heading {
+    margin-bottom: 60px;
+    text-align: center;
+    @include md-screen {
+        margin-bottom: 40px;
+    }
+
+    @include msm-screen {
+        margin-bottom: 30px;
+    }
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: rem(20px);
+        @include xsm-screen {
+            flex-wrap: wrap;
+        }
+    }
+
+    &__title {
+        margin-bottom: 0;
+        text-transform: capitalize;
+        max-width: rem(800px);
+        margin: 0 auto;
+    }
+
+    &__subtitle {
+        font-size: rem(18px);
+        font-weight: 400;
+        text-transform: capitalize;
+        color: hsl(var(--base));
+        margin-bottom: rem(24px);
+    }
+
+    &__btn {
+        a {
+            width: rem(84px);
+            height: rem(84px);
+            background-color: hsl(var(--section-bg));
+            border: rem(1px) solid hsl(var(--white) / 0.04);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: hsl(var(--base));
+            font-size: rem(36px);
+            transition: .3s;
+
+            @include sm-screen {
+                font-size: rem(24px);
+                width: rem(60px);
+                height: rem(60px);
+            }
+
+            @include msm-screen {
+                font-size: rem(20px);
+                width: rem(48px);
+                height: rem(48px);
+            }
+        }
+    }
+    &.style-left {
+        text-align: left;
+        .section-heading {
+            &__inner {
+                align-items: flex-start;
+            }
+            &__title {
+                margin-left: unset;
+            }
+        }
+    }
+}
+
+/* ======================  Section Heading End  ======================*/
+
+
+/* ======================  Gear Body Start  ======================*/
+
+.section__wrap {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.gear__sp {
+    position: absolute;
+    left: rem(-90px);
+    top: 18%;
+    z-index: -3;
+    max-width: rem(320px);
+    user-select: none;
+    pointer-events: none;
+    @include sm-screen {
+        display: none;
+    }
+
+    img {
+        width: 100%;
+        animation: gearAnimationReverse 20s linear 0s infinite normal none;
+    }
+
+    &.gear__sp__two {
+        top: 23%;
+        left: auto;
+        right: rem(-90px);
+        @include sm-screen {
+            display: none;
+        }
+
+        img {
+            animation: gearAnimationReverse 16s linear 0s infinite normal none;
+        }
+    }
+}
+
+/* ======================  Gear Body End  ======================*/
+
+
+/* ======================  Gear Animation Start  ======================*/
+@keyframes gearAnimation {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes gearAnimationReverse {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(-360deg);
+    }
+}
+
+/* ======================  Gear Animation End  ======================*/
+
+
+/* ======================  Blink Animation Start  ======================*/
+@keyframes heroSocial {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes heroSocial2 {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* ======================  Blink Animation End  ======================*/
+
+
+/* ======================  Zoom Animation Start  ======================*/
+@keyframes zoomStar {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(0.4);
+    }
+}
+
+/* ======================  Blink Animation End  ======================*/

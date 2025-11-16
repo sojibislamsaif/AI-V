@@ -1,0 +1,152 @@
+/* =========================================== Blog Details Css Start ==============================*/
+.blog-details {
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 16px;
+    background: linear-gradient(360deg, hsl(var(--base) / .1) 20%, hsl(var(--black)) 60%);
+    border: 1px solid hsl(var(--white)/.1);
+
+    &__thumb {
+        height: 450px;
+        max-height: 100%;
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+
+        @include md-screen {
+            height: 350px;
+        }
+
+        @include sm-screen {
+            height: 300px;
+        }
+    }
+
+    &__content {
+        padding: 30px 0;
+        padding-bottom: 15px;
+
+        &-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            border-top: 1px solid hsl(var(--white) / .1);
+            padding-top: 30px;
+            flex-wrap: wrap;
+
+            .social-share {
+                &__title {
+                    color: hsl(var(--white)/.7);
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+
+    &__subtitle {
+        background-color: hsl(var(--base));
+        padding: 6px 16px;
+        color: hsl(var(--white));
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 1;
+        margin-bottom: 10px;
+    }
+
+    &__title {
+        margin-bottom: 12px;
+    }
+
+    &__desc {
+        margin-bottom: 15px;
+    }
+
+}
+
+.social-list {
+    &.list-two {
+        gap: 5px 10px;
+        display: flex;
+        flex-wrap: wrap;
+
+        .social-list {
+            &__item {
+                margin-right: 0;
+
+                &::after {
+                    display: none;
+                }
+            }
+
+            &__link {
+                background-color: hsl(var(--white) / 0.1);
+                color: hsl(var(--body-color));
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                &:hover {
+                    background-color: hsl(var(--base));
+                    color: hsl(var(--white)) !important;
+                }
+            }
+        }
+    }
+}
+
+.content-item {
+    margin-bottom: 30px;
+
+    &__thumb {
+        width: 58%;
+        height: 100%;
+        border-radius: 12px;
+        overflow: hidden;
+
+        @include xl-screen {
+            width: 50%;
+        }
+        @include lg-screen {
+            width: 100%;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    &__right {
+        width: 42%;
+
+        @include xl-screen {
+            width: 50%;
+        }
+        @include lg-screen {
+            width: 100%;
+        }
+    }
+}
+
+.content-item:has(.content-item__thumb) {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 20px 60px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    @include xl-screen {
+        gap: 20px 40px;
+    }
+    @include lg-screen {
+        flex-direction: column;
+    }
+}
+
+/* ========================================== Blog Details Css End ======================================*/

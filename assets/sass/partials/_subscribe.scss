@@ -1,0 +1,126 @@
+/*============= subscribe section css start here =============*/
+.subscribe-section {
+    margin-top: calc(-1 * var(--newsletter-h) / 2);
+    position: relative;
+    z-index: 1;
+}
+
+body:has(.subscribe-section) main {
+    padding-bottom: calc(var(--newsletter-h) / 2);
+}
+
+.subscribe-wrapper {
+    position: relative;
+    background-color: hsl(var(--section-bg));
+    padding: 75px;
+    border-radius: 24px;
+    background-image: linear-gradient(to bottom, hsl(var(--base) / 0.1), hsl(var(--base) / 0.02), hsl(var(--base) / 0.1));
+    overflow: hidden;
+    @include lg-screen {
+        padding: 50px 40px;
+    }
+
+    @include md-screen {
+        padding: 30px;
+    }
+    @include msm-screen {
+        padding: 24px;
+    }
+
+    .subscribe-content {
+        width: 50%;
+        position: relative;
+
+        @include md-screen {
+            width: 60%;
+        }
+
+        @include sm-screen {
+            width: 100%;
+        }
+
+        &__shape {
+            position: absolute;
+            right: -80px;
+            bottom: 60px;
+
+            @include md-screen {
+                display: none;
+            }
+        }
+
+        &__title {
+            color: hsl(var(--white));
+            margin-bottom: 10px;
+
+            @include msm-screen {
+                font-size: 32px;
+            }
+        }
+
+        &__text {
+            color: hsl(var(--white));
+            font-size: rem(18px);
+            margin-bottom: 30px;
+
+            @include sm-screen {
+                font-size: 15px;
+            }
+
+            @include xsm-screen {
+                font-size: 14px;
+            }
+        }
+    }
+
+    .subscribe-thumb {
+        position: absolute;
+        right: 35px;
+        top: 50%;
+        z-index: 2;
+        transform: translateY(-50%);
+        max-width: 400px;
+
+        &::after {
+            position: absolute;
+            content: '';
+            top: 50%;
+            transform: translate(-50%, -50%);
+            left: 50%;
+            background-color: hsl(var(--base));
+            filter: blur(80px);
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        @include xl-screen {
+            right: 20px;
+            max-width: 470px;
+        }
+
+        @include lg-screen {
+            max-width: 400px;
+        }
+
+        @include md-screen {
+            max-width: 270px;
+            right: 5px;
+        }
+
+        @include sm-screen {
+            display: none;
+        }
+    }
+}
+
+.input-group-text.input-text-style {
+    background: hsl(var(--base));
+    border: none;
+    padding: 0 24px;
+    font-size: 20px;
+    color: hsl(var(--btn-color));
+}
+
+/*============== subscribe section css end here ===============*/
